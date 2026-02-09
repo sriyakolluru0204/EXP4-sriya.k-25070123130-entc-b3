@@ -7,9 +7,9 @@ duplicate insertions showing uniqueness.
 
 
 
-Algorithm: Study of Sets in Python**
+Algorithm: Study of Sets in Python
 
-### 1. Create and Display a Set**
+1. Create and Display a Set**
 
 1. Start
 2. Create a set with elements (e.g., fruits).
@@ -18,7 +18,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 2. Check Duplicate Values**
+ 2. Check Duplicate Values
 
 1. Start
 2. Create a set with duplicate elements.
@@ -28,7 +28,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 3. Check Membership**
+ 3. Check Membership
 
 1. Start
 2. Create a set.
@@ -38,7 +38,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 4. Add and Remove Elements**
+ 4. Add and Remove Elements
 
 1. Start
 2. Create a set.
@@ -50,7 +50,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 5. Perform Set Operations**
+ 5. Perform Set Operations
 
 1. Start
 2. Create two sets A and B.
@@ -65,7 +65,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 6. Create Frozenset**
+6. Create Frozenset
 
 1. Start
 2. Create a `frozenset`.
@@ -74,7 +74,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-### 7. Practical Applications (Students/Courses Example)**
+ 7. Practical Applications (Students/Courses Example)
 
 1. Start
 2. Create sets for students or subjects.
@@ -85,7 +85,7 @@ Algorithm: Study of Sets in Python**
 
 
 
-Logic of the Program*
+Logic of the Program
 
 * A **set** in Python is an unordered collection of unique elements.
 * Sets do not allow duplicates.
